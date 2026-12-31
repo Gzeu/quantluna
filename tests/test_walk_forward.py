@@ -175,7 +175,6 @@ class TestOOSNonLeakage:
         def patched_run_oos(fold_idx, is_idx, oos_idx):
             # Reconstituim anchor din IS tail manual
             from core.spread import SpreadEngine as SE
-            from core.kalman_filter import KalmanHedgeRatio as KHR
             se = _factory()
             import warnings
             with warnings.catch_warnings():
